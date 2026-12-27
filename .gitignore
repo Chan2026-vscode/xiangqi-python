@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.log
+# 本地大模型配置与密钥（严禁提交）
+llm_config.json
+.env
+*.local.json

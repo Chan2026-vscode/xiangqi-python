@@ -1,0 +1,69 @@
+=== 第 1 步：α-β 教师自对弈生成数据 ===
+  对局 01/48:  96 步, 黑胜 (max_plies_adjudication), 累计 2.8s
+  对局 02/48:  96 步, 和棋 (max_plies_adjudication), 累计 4.5s
+  对局 03/48:  48 步, 黑胜 (mate), 累计 6.0s
+  对局 04/48:  96 步, 黑胜 (max_plies_adjudication), 累计 8.8s
+  对局 05/48:  96 步, 红胜 (max_plies_adjudication), 累计 10.4s
+  对局 06/48:  96 步, 红胜 (max_plies_adjudication), 累计 12.9s
+  对局 07/48:  96 步, 黑胜 (max_plies_adjudication), 累计 14.8s
+  对局 08/48:  96 步, 红胜 (max_plies_adjudication), 累计 16.4s
+  对局 09/48:  96 步, 黑胜 (max_plies_adjudication), 累计 18.2s
+  对局 10/48:  96 步, 红胜 (max_plies_adjudication), 累计 20.1s
+  对局 11/48:  81 步, 和棋 (repetition), 累计 22.9s
+  对局 12/48:  60 步, 黑胜 (mate), 累计 25.1s
+  对局 13/48:  90 步, 黑胜 (stalemate), 累计 27.1s
+  对局 14/48:  96 步, 红胜 (max_plies_adjudication), 累计 29.8s
+  对局 15/48:  96 步, 红胜 (max_plies_adjudication), 累计 31.7s
+  对局 16/48:  96 步, 红胜 (max_plies_adjudication), 累计 33.7s
+  对局 17/48:  96 步, 红胜 (max_plies_adjudication), 累计 34.9s
+  对局 18/48:  48 步, 和棋 (repetition), 累计 36.5s
+  对局 19/48:  96 步, 红胜 (max_plies_adjudication), 累计 38.6s
+  对局 20/48:  96 步, 红胜 (max_plies_adjudication), 累计 40.4s
+  对局 21/48:  96 步, 黑胜 (max_plies_adjudication), 累计 42.9s
+  对局 22/48:  96 步, 黑胜 (max_plies_adjudication), 累计 46.6s
+  对局 23/48:  96 步, 黑胜 (max_plies_adjudication), 累计 48.7s
+  对局 24/48:  96 步, 红胜 (max_plies_adjudication), 累计 50.5s
+  对局 25/48:  93 步, 红胜 (mate), 累计 53.3s
+  对局 26/48:  96 步, 黑胜 (max_plies_adjudication), 累计 55.5s
+  对局 27/48:  96 步, 红胜 (max_plies_adjudication), 累计 58.3s
+  对局 28/48:  96 步, 红胜 (max_plies_adjudication), 累计 61.5s
+  对局 29/48:  74 步, 黑胜 (stalemate), 累计 63.4s
+  对局 30/48:  96 步, 红胜 (max_plies_adjudication), 累计 66.1s
+  对局 31/48:  96 步, 黑胜 (max_plies_adjudication), 累计 68.5s
+  对局 32/48:  96 步, 红胜 (max_plies_adjudication), 累计 70.3s
+  对局 33/48:  96 步, 和棋 (max_plies_adjudication), 累计 73.9s
+  对局 34/48:  96 步, 红胜 (max_plies_adjudication), 累计 76.7s
+  对局 35/48:  96 步, 黑胜 (max_plies_adjudication), 累计 79.2s
+  对局 36/48:  96 步, 红胜 (max_plies_adjudication), 累计 80.6s
+  对局 37/48:  96 步, 红胜 (max_plies_adjudication), 累计 83.2s
+  对局 38/48:  96 步, 红胜 (max_plies_adjudication), 累计 86.4s
+  对局 39/48:  96 步, 黑胜 (max_plies_adjudication), 累计 89.1s
+  对局 40/48:  96 步, 黑胜 (max_plies_adjudication), 累计 91.5s
+  对局 41/48:  96 步, 黑胜 (max_plies_adjudication), 累计 93.1s
+  对局 42/48:  96 步, 红胜 (max_plies_adjudication), 累计 96.1s
+  对局 43/48:  96 步, 黑胜 (max_plies_adjudication), 累计 98.2s
+  对局 44/48:  96 步, 黑胜 (max_plies_adjudication), 累计 100.1s
+  对局 45/48:  96 步, 红胜 (max_plies_adjudication), 累计 103.2s
+  对局 46/48:  96 步, 黑胜 (max_plies_adjudication), 累计 107.1s
+  对局 47/48:  74 步, 黑胜 (stalemate), 累计 109.3s
+  对局 48/48:  96 步, 红胜 (max_plies_adjudication), 累计 111.6s
+数据生成完成：48 局 / 4408 个局面，红胜 23、黑胜 21、和棋 4，用时 111.6s
+
+=== 第 2 步：训练策略-价值网络 ===
+
+训练样本 7516（含镜像增强），验证样本 650，网络参数量 203,979
+  Epoch 01/10 | train 2.909 (P 2.557, V 0.352) | val 3.783 (P 2.599, V 1.184, top1 22.8%) | 5.9s
+  Epoch 02/10 | train 2.324 (P 2.200, V 0.124) | val 3.224 (P 2.574, V 0.650, top1 22.9%) | 11.4s
+  Epoch 03/10 | train 2.093 (P 2.000, V 0.093) | val 3.373 (P 2.602, V 0.771, top1 25.2%) | 16.9s
+  Epoch 04/10 | train 1.881 (P 1.806, V 0.074) | val 3.378 (P 2.721, V 0.658, top1 24.9%) | 22.4s
+  Epoch 05/10 | train 1.618 (P 1.556, V 0.062) | val 3.543 (P 2.941, V 0.602, top1 25.7%) | 27.9s
+  Epoch 06/10 | train 1.355 (P 1.304, V 0.051) | val 3.751 (P 3.224, V 0.527, top1 22.6%) | 33.4s
+  Epoch 07/10 | train 1.082 (P 1.034, V 0.048) | val 4.058 (P 3.543, V 0.515, top1 24.3%) | 38.9s
+  Epoch 08/10 | train 0.827 (P 0.785, V 0.042) | val 4.900 (P 4.412, V 0.488, top1 23.8%) | 44.3s
+  Epoch 09/10 | train 0.635 (P 0.597, V 0.039) | val 5.490 (P 4.968, V 0.522, top1 25.7%) | 49.8s
+  Epoch 10/10 | train 0.497 (P 0.461, V 0.036) | val 6.159 (P 5.627, V 0.532, top1 24.3%) | 55.3s
+
+模型已保存：model/xiangqi_net.pt (820.4 KB)
+训练历史：model/training_history.json
+最佳轮次 2，验证损失 3.2240，总用时 59.5s
+EXIT=0

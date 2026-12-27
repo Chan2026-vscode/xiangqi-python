@@ -1,0 +1,22 @@
+中国象棋界面素材来源与许可
+================================
+
+素材包：xboard-xiangqi-theme-douyin（使用“抖音美好体”制作的中国象棋棋子/棋盘图片）
+作者：Careone <emacslocale@126.com>
+项目地址：https://sourceforge.net/projects/emacslocale/files/xiangqi/xboard-xiangqi-theme-douyin
+下载文件：xboard-xiangqi-theme-douyin_0.1-kba1_all.deb（版本 0.1，2023-11-24）
+下载日期：2026-12-19
+许可证：GNU General Public License v3.0 or later（GPL-3+），完整文本见 LICENSE-GPL-3.0.txt
+原始版权声明见 素材授权-copyright.txt
+
+使用方式：
+- assets/original/ 保留从 .deb 中解包出的原始 PNG：
+  - original/board.png ← textures/xqboard-douyin-9x10.png（441×490）
+  - original/pieces/red_*.png ← xiangqi-douyin/White*.png（红方：红字透明底，57×57）
+  - original/pieces/black_*.png ← xiangqi-douyin/Black*.png（黑方：墨色圆底，57×57）
+- assets/ui/ 为程序运行时直接加载的预处理图（用 Pillow 的 LANCZOS 重采样放大）：
+  - ui/board.png：504×560（每格 56 像素）
+  - ui/pieces/*.png：54×54
+- 本项目仅使用该素材包中的棋盘与棋子图片。
+
+说明：素材采用 GPL-3+；如再分发本项目，请保留本说明、版权声明与 GPL-3.0 许可证文本。
